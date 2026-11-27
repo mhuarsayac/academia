@@ -6,17 +6,13 @@ const app = express()
 app.use(express.static(path.join(__dirname, 'public')));
 
 let conexion = mysql.createConnection({
-    /*
+    
     host: process.env.MYSQLHOST,
     port: process.env.MYSQLPORT,
     database: process.env.MYSQLDATABASE,
     user: process.env.MYSQLUSER,
     password: process.env.MYSQLPASSWORD
-    */
-    host: "localhost",
-    database: "academia",
-    user: "root",
-    password: ""
+    
 });
 app.set("view engine", "ejs");
 app.use(express.json());
